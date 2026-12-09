@@ -1,0 +1,24 @@
+# æž„å»ºäº§ç‰©
+bin/
+obj/
+dist/
+publish/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# è°ƒè¯•ä¸Žæµ‹è¯•
+.test*/
+*.log
+*.tmp
+
+# ç³»ç»Ÿ
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ·¢²¼°ü
+*.zip
